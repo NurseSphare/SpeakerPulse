@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: speakerpulse
+    runtime: docker
+    plan: starter
+    healthCheckPath: /health
+    disk:
+      name: speakerpulse-data
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: PUBLIC_ORIGIN
+        sync: false
+      - key: PRODUCTION
+        value: '1'
+      - key: DATABASE_PATH
+        value: /data/speakerpulse.db

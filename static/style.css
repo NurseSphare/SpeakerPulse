@@ -38,3 +38,19 @@
   .home-page .hero-actions .card{padding:16px}
 }
 [dir=rtl] .home-page .hero h1{letter-spacing:0}
+
+
+/* Compact admin session header and controls (session view only). */
+.session-page .nav{margin-bottom:24px}
+.session-page .session-heading{gap:8px;align-items:center;margin-bottom:12px}
+.session-page .session-heading h1{font-size:clamp(25px,3vw,36px);line-height:1.2;letter-spacing:-.6px;margin:0;min-width:0;overflow-wrap:anywhere;flex:1 1 220px}
+.session-page #connection{font-size:13px;white-space:nowrap}
+.session-page .session-actions{gap:8px;margin-bottom:12px}
+.session-page button:not(.tiny),.session-page .button:not(.tiny){font-size:13px;padding:8px 13px;min-height:36px;border-radius:10px;line-height:1.35}
+.session-page .session-actions button,.session-page .session-actions .button{white-space:nowrap}
+[dir=rtl] .session-page .session-heading h1{letter-spacing:0}
+@media(max-width:720px){
+  .session-page .nav{margin-bottom:18px}
+  .session-page .session-actions{gap:6px}
+  .session-page .session-actions button,.session-page .session-actions .button{min-height:38px}
+}

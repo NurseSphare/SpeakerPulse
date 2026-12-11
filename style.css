@@ -38,34 +38,3 @@
   .home-page .hero-actions .card{padding:16px}
 }
 [dir=rtl] .home-page .hero h1{letter-spacing:0}
-
-
-/* Compact admin session header and controls (session view only). */
-.session-page .nav{margin-bottom:24px}
-.session-page .session-heading{gap:8px;align-items:center;margin-bottom:12px}
-.session-page .session-heading h1{font-size:clamp(25px,3vw,36px);line-height:1.2;letter-spacing:-.6px;margin:0;min-width:0;overflow-wrap:anywhere;flex:1 1 220px}
-.session-page #connection{font-size:13px;white-space:nowrap}
-.session-page .session-actions{gap:8px;margin-bottom:12px}
-.session-page button:not(.tiny),.session-page .button:not(.tiny){font-size:13px;padding:8px 13px;min-height:36px;border-radius:10px;line-height:1.35}
-.session-page .session-actions button,.session-page .session-actions .button{white-space:nowrap}
-[dir=rtl] .session-page .session-heading h1{letter-spacing:0}
-@media(max-width:720px){
-  .session-page .nav{margin-bottom:18px}
-  .session-page .session-actions{gap:6px}
-  .session-page .session-actions button,.session-page .session-actions .button{min-height:38px}
-}
-
-
-/* Session-specific audience QR above Live Q&A on the speaker display. */
-.speaker-join{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px;padding:12px 10px;margin:0 0 16px;border:1px solid var(--line);border-radius:18px;background:var(--soft);flex:none;text-align:start}
-.speaker-qr{display:grid;place-items:center;width:clamp(132px,11vw,190px);max-width:100%;aspect-ratio:1;flex:0 1 auto;padding:16px;background:#fff;border:1px solid #dce9eb;border-radius:12px;color:#183744;font-size:11px;line-height:1.4;text-align:center;text-decoration:none;overflow:hidden}
-.speaker-qr canvas,.speaker-qr img,.speaker-qr table{width:100%!important;height:auto!important;max-width:100%;margin:0!important;border-radius:0;image-rendering:pixelated}
-.speaker-join-copy{flex:1 1 106px;min-width:0;max-width:220px}
-.speaker-join-copy .eyebrow{font-size:10px;letter-spacing:1.1px;margin-bottom:5px;overflow-wrap:anywhere}
-.speaker-join-copy strong{display:block;font-size:clamp(15px,1.45vw,22px);line-height:1.15;color:var(--ink)}
-.speaker-join-copy p{font-size:12px;line-height:1.4;margin:6px 0 0}
-.questions-panel>#questionlist{min-height:0;overflow:auto;flex:0 1 auto;scrollbar-width:thin}
-.questions-panel>.row{flex:none}
-@media(max-width:900px){.speaker-join{gap:8px;padding:8px;margin-bottom:12px;text-align:center}.speaker-join-copy{flex:1 1 100%;max-width:none}.speaker-qr{width:144px;padding:14px}}
-@media(max-height:780px) and (min-width:901px){.speaker-qr{width:140px;padding:14px}.speaker-join{padding:8px;margin-bottom:12px;gap:10px}.questions-panel .q-live{padding:10px;margin-top:9px}.questions-panel .q-live p{margin:6px 0 8px;font-size:clamp(14px,1.3vw,20px)}}
-@media(max-width:520px){.speaker-qr{width:100%;padding:10px}.speaker-join-copy .eyebrow{display:none}.speaker-join-copy strong{font-size:13px}.speaker-join-copy p{font-size:10px}.speaker-join{padding:5px;gap:6px}}
